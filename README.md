@@ -16,8 +16,8 @@
 ```yaml
 name: Shahzaneer Ahmed
 role: Cloud DevOps Engineer | Solution Architect
-current_company: i2c Inc. (FinTech | California, US)
-education: B.S. Computer Science @ COMSATS University Islamabad
+current_company: Webyance. (Self-Employed)
+education: B.S. Minor in Business and Major in Information Technology  @ UET Lahore
 experience: 2+ Years
 
 specializations:
@@ -34,10 +34,10 @@ goal_2026: >
 
 interests:
   - Content Creation 📰
-  - Cricket 🏏 (Left Arm wrist Spin + left hand batter)
+  - Cricket Learning new skills , Upskilling Myself 
   - Community Building 🤝
 
-contact: shahzaneer.dev@gmail.com
+contact: ahmadzahid50100@gmail.com
 ```
 
 ---
@@ -242,9 +242,9 @@ contact: shahzaneer.dev@gmail.com
 
 <div align="center">
 
-<a href="https://github.com/shahzaneer">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=shahzaneer&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=78F713&icon_color=78F713&text_color=c9d1d9"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahzaneer&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=78F713&text_color=c9d1d9"/>
+<a href="https://github.com/StellarTechZahid">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=StellarTechZahid&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=78F713&icon_color=78F713&text_color=c9d1d9"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=StellarTechZahid&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=78F713&text_color=c9d1d9"/>
 </a>
 
 <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=shahzaneer&theme=github-dark-blue&hide_border=true&background=0d1117&ring=78F713&fire=ff6b35&currStreakLabel=78F713" />
@@ -255,22 +255,22 @@ contact: shahzaneer.dev@gmail.com
 
 ## Connect with me:
 
-<a href="https://www.instagram.com/shahzaneer/">
+<a href="https://www.instagram.com/ahmadzahiddd/">
   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
-<a href="https://www.linkedin.com/in/shahzaneer/">
+<a href="https://www.linkedin.com/in/ahmad-z-a97896286/">
   <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="https://wa.me/+923164606490">
+<a href="https://wa.me/+923284161874">
   <img src="https://img.shields.io/badge/Whatsapp-27e650c4?style=for-the-badge&logo=whatsapp&logoColor=white" />
 </a>
-<a href="https://leetcode.com/shahzaneer/">
+<a href="https://leetcode.com/ahmadzahidd/">
   <img src="https://img.shields.io/badge/leetcode-FFFFFF?style=for-the-badge&logo=leetcode&logoColor=blue" />
 </a>
-<a href="https://medium.com/@shahzaneer">
+<a href="https://medium.com/@ahmadzahid50100">
   <img src="https://img.shields.io/badge/medium-000000?style=for-the-badge&logo=medium&logoColor=white" />
 </a>
-<a href="https://twitter.com/shahzaneerdev">
+<a href="https://twitter.com/ahmadzahidddev">
   <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
 </a>
 
@@ -279,8 +279,8 @@ contact: shahzaneer.dev@gmail.com
 ## ❤ Views and Followers
 
 <a href="https://github.com/Meghna-DAS/github-profile-views-counter">
-  <img src="https://komarev.com/ghpvc/?username=shahzaneer">
+  <img src="https://komarev.com/ghpvc/?username=StellarTechZahid">
 </a>
-<a href="https://github.com/shahzaneer?tab=followers">
-  <img src="https://img.shields.io/github/followers/shahzaneer?label=Followers&style=social" alt="GitHub Badge">
+<a href="https://github.com/StellarTechZahid?tab=followers">
+  <img src="https://img.shields.io/github/followers/StellarTechZahid?label=Followers&style=social" alt="GitHub Badge">
 </a>
