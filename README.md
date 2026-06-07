@@ -2,8 +2,8 @@
 
 # 👋 Hey, I'm Ahmad Zahid
 
-### Architecting Resilience. Engineering Automation. Delivering at Scale.
-### The Code Ships Itself — I Just Design & Build the Track
+### Architecting resilient systems. Engineering automation-first workflows. Delivering scalable cloud solutions.
+### I design the systems behind the code — so it can run, scale, and automate itself.
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=&pause=1000&color=78F713&width=500&center=true&lines=Cloud+DevOps+Engineer;Solution+Architect;Automation+Engineer;Infrastructure+%26+Platform+Engineer;DevSecOps+Practitioner)](https://git.io/typing-svg)
 
@@ -34,7 +34,7 @@ goal_2026: >
 
 interests:
   - Content Creation 📰
-  - Cricket Learning new skills , Upskilling Myself 
+  - Learning new skills , Upskilling Myself 
   - Community Building 🤝
 
 contact: ahmadzahid50100@gmail.com
