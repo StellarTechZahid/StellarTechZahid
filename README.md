@@ -14,7 +14,7 @@
 ## `$ cat about_me.yaml`
 
 ```yaml
-name: Shahzaneer Ahmed
+name: Ahmad Zahid
 role: Cloud DevOps Engineer | Solution Architect
 current_company: Webyance. (Self-Employed)
 education: B.S. Minor in Business and Major in Information Technology  @ UET Lahore
@@ -91,152 +91,59 @@ contact: ahmadzahid50100@gmail.com
 ---
 
 ## `$ cat experience.log`
+<br>
 
 <details>
-<summary><b>🏢 i2c Inc. · Full-time · 1 yr 2 mos · California, US</b></summary>
-
+<summary><b>☁️ DevOps & Cloud Practitioner · Self-Driven Projects · 2023 – Present</b></summary>
 <br>
 
-**`Cloud DevOps Engineer (Automation)` — Jan 2026 – Present**
-> Promoted to senior DevOps responsibilities within the Core Platform Team
-
-- ⚡ Improved and optimized existing CI/CD pipelines for **efficiency, reliability, and scalability**
-- 🐍 Automated and maintained **client onboarding scripts** using Shell & Python, reducing manual effort
-- 🔴 Deployed applications on **OpenShift** leveraging container orchestration for production workloads
-- 🔧 Developed **Ansible automation scripts** for infrastructure provisioning and deployment
-- 🔐 Implemented **DevSecOps practices** including TLS certificate management with **Vault & ESO**
-- 📊 Built **ELK logging stack from scratch**, ensuring centralized observability across environments
-- 🏆 Took ownership of the **enterprise DevOps ecosystem**, driving automation, security & operational excellence
-
-<br>
-
-**`Associate Cloud DevOps Engineer (Automation)` — Jun 2025 – Jan 2026**
-> Promoted to the Core DevOps/Platform Team of i2c Inc.
-
-- 🛡️ Provided **L3/L4 DevOps Support** by architecting and automating infrastructure components
-- ☸️ Built and managed **Kubernetes clusters** to support scalable containerized workloads
-- 🔄 Implemented **GitOps workflows using ArgoCD** for secure, automated, declarative deployments
-- 🏗️ Designed and maintained **100+ CI/CD pipelines**, streamlining code integration, delivery & regression testing
-- ✅ Integrated **SonarQube** for code quality checks and automated feedback loops
-- 📦 Managed artifacts using **Nexus**, automated IaC using **Helm & Kustomize**
-- 📈 Integrated **Prometheus & Grafana** for real-time monitoring, observability, and alerting
-- 🐳 Optimized **Dockerized environments** for performance, consistency & reproducibility
-
-<br>
-
-**`Associate Cloud DevOps Engineer (SRE & Release)` — Feb 2025 – Jun 2025**
-> Started at the SRE & Release team, supporting enterprise-scale production systems
-
-- 🌐 Supported production-grade systems across **Dev, QA, UAT, Staging, Perf & Production** environments
-- 🚨 Delivered **L1/L2 incident response** for **27+ scrum teams** — triage, escalation & resolution
-- 📡 Monitored and managed **300+ batch processes, 200+ applications & 100+ web services**
-- 🔍 Performed **Root Cause Analysis (RCA)** for critical incidents to minimize downtime
-- 🐧 Hands-on with **Red Hat Enterprise Linux (RHEL)** for operations, troubleshooting & production support
-- 🤖 Automated recurring tasks using **Shell scripting** to reduce manual effort
-- 📋 Managed release versions with **Git & SVN** across on-prem environments
-- 🔭 Utilized **Nagios, Xymon & Dynatrace** for proactive alerting, detection & issue resolution
+- Built and deployed multiple full-stack applications using **Linux, AWS, Docker, Kubernetes**
+- Practiced complete CI/CD pipelines using **Jenkins** for automated build, test, and deployment workflows
+- Infrastructure provisioning and automation using **Terraform (IaC)** and configuration management with **Ansible**
+- Worked with **Kubernetes clusters** for container orchestration and scaling applications
+- Designed and implemented cloud-based architectures following DevOps best practices (monitoring, scalability, automation)
+- Continuously improving hands-on skills through real-world deployment practice and experimentation
 
 </details>
 
 <details>
-<summary><b>🎓 Buildables · Cloud & DevOps Fellowship Instructor · Aug–Nov 2025 · Remote, Pakistan</b></summary>
+<summary><b>🌐 Founder · ThynkTech Community · 12th Grade – Present</b></summary>
 <br>
 
-- Trained and mentored **10 fellows** for entry-level Cloud/DevOps roles
-- Covered DevOps fundamentals and multi-cloud foundations across **AWS (CCP), GCP (ACE) & Azure (AZ-900)**
-- Focused on cloud security basics, cost awareness, real-world deployment & interview readiness
+- Founded **ThynkTech**, a student-driven tech community focused on innovation and collaboration
+- Built a platform where students and professionals can:
+  - Share latest technologies and innovations  
+  - Collaborate on projects and ideas  
+  - Discuss career opportunities and job updates  
+  - Get help and guidance on technical problems  
+- Actively growing the community through engagement, discussions, and peer learning culture
+- Promoting tech awareness among students and beginners in Pakistan
 
 </details>
 
 <details>
-<summary><b>🦅 DevHawks · Backend & MLOps Engineer · Sep 2023 – Nov 2024 · Remote, Pakistan</b></summary>
+<summary><b>🤝 Community Events & Tech Engagement · Pakistan · 2023 – Present</b></summary>
 <br>
 
-- Built **RESTful APIs** with FastAPI & Go (Fin), improving response times by **30%**
-- Integrated **WebSockets** for real-time features, reducing latency by **25%**
-- Containerized apps with **Docker**, boosting deployment efficiency by **40%**
-- Automated **CI/CD with GitHub Actions**, cutting deployment time by **50%**
-- Optimized APIs, reducing server load by **35%** and enhancing scalability
+- Participated in multiple **tech/community events and meetups across Pakistan**
+- Gained hands-on exposure to **industry workflows, tools, and modern development practices**
+- Interacted with developers, engineers, and professionals from different domains
+- Strengthened practical understanding of **cloud computing, DevOps culture, and software engineering workflows**
+- Applied learnings directly into personal projects and deployments
 
 </details>
 
 <details>
-<summary><b>📱 Bytewise Limited · Flutter Fellowship Instructor · Jun–Sep 2024 · Remote, Pakistan</b></summary>
+<summary><b>⚙️ Technical Stack (Hands-On)</b></summary>
 <br>
 
-- Trained **20+ fellows** in Flutter, Firebase, app architecture & mobile app development
-- Developed and delivered a comprehensive training program from beginner to advanced levels
-- Provided project guidance for **5+ projects** and led the fellowship program end-to-end
+- **Cloud:** AWS (EC2, S3, IAM, basic architecture design)
+- **DevOps:** Docker, Kubernetes, Jenkins, Terraform, Ansible  
+- **OS:** Linux (Ubuntu, basic system administration, shell usage)
+- **Backend/Projects:** Deployment-focused full-stack integration experience
+- **Version Control:** Git, GitHub workflows
 
 </details>
-
-<details>
-<summary><b>💼 Arbisoft · Software Engineer Intern · Jul–Sep 2023 · Lahore, Pakistan (On-site)</b></summary>
-<br>
-
-- Selected after a rigorous interview and shortlisting process at one of Pakistan's leading software houses
-- Learned best practices in **clean coding, design patterns & mobile app development (Android + Flutter)**
-- Received guidance from experienced software professionals at Arbisoft
-
-</details>
-
----
-
-## `$ cat community.log`
-
-<details>
-<summary><b>🔒 Cloud Native Security Lahore (CNCF) · Core Team Member · Jul–Nov 2025</b></summary>
-<br>
-
-- Part of the core team for CNS Lahore, an **official CNCF community**
-- Managed outreach for **CNCF's 10th Anniversary** celebrations in Lahore, Pakistan
-- Engaged with Cloud, DevSecOps, Kubernetes & Security professionals to build community presence
-
-</details>
-
-<details>
-<summary><b>🎤 TEDxCOMSATS ISLAMABAD · Founder & 2X Organizer · Dec 2022 – Jan 2025</b></summary>
-<br>
-
-- **Founded** TEDxCUI — secured the official TED license and organized the inaugural event.
-- Theme: *"Reviving the Thought Process"* & *"The Journey Within"* — curated **20+ speakers** from diverse fields
-- Returned as **Team Mentor** for TEDxCUI 2nd edition (2024)
-
-</details>
-
-<details>
-<summary><b>👨‍💻 Google Developer Students Club CUI · Campus Lead · Aug 2023 – Aug 2024</b></summary>
-<br>
-
-- Reinvigorated GDSC CUI from the ground up as **Campus Lead**
-- Built **10+ teams** across programming, web, mobile, and AI/ML
-- Organized **30+ events** including 8 physical events
-- Led GDSC CUI to become the **best computing club** at COMSATS University Islamabad
-- Continued as **Team Mentor** (Jul 2024 – Present)
-
-</details>
-
-<details>
-<summary><b>☁️ AWS Learning Club CUI · Founding Mentor · Sep 2024 – Jan 2025</b></summary>
-<br>
-
-- Contributed to establishing the **first AWS Cloud Club** at COMSATS University Islamabad
-- Organized **4 impactful events** spreading cloud technology awareness among students
-
-</details>
-
-<details>
-<summary><b>🦋 Flutter Islamabad · Outreach Lead & Social Media Manager · Jul 2022 – Nov 2025</b></summary>
-<br>
-
-- Core team at **Pakistan's First Official Flutter Community**
-- Established partnerships with **20+ GDSC Chapters**, expanding reach across Pakistan
-- Secured sponsorships for community events and workshops
-- Managed all social media channels — Instagram, LinkedIn, Twitter & Facebook
-
-</details>
-
----
 
 ## `$ cat metrics.dashboard`
 
@@ -247,10 +154,11 @@ contact: ahmadzahid50100@gmail.com
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=StellarTechZahid&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=78F713&text_color=c9d1d9"/>
 </a>
 
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=shahzaneer&theme=github-dark-blue&hide_border=true&background=0d1117&ring=78F713&fire=ff6b35&currStreakLabel=78F713" />
+<br/>
+
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=StellarTechZahid&theme=github-dark-blue&hide_border=true&background=0d1117&ring=78F713&fire=ff6b35&currStreakLabel=78F713" />
 
 </div>
-
 ---
 
 ## Connect with me:
