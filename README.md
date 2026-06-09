@@ -160,6 +160,14 @@ contact: ahmadzahid50100@gmail.com
 
 </div>
 ---
+---
+
+## 📈 Activity Graph
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=StellarTechZahid&theme=tokyo-night&hide_border=true" alt="Activity Graph">
+</div>
+
+---
 
 ## Connect with me:
 
